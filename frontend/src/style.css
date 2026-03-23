@@ -52,6 +52,12 @@
 
 body {
   margin: 0;
+  background: #f5f5f5;
+  font-family: var(--el-font-family);
+}
+
+#app {
+  height: 100vh;
 }
 
 h1,

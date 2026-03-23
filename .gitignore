@@ -9,6 +9,7 @@ backend/__pycache__/
 backend/.env
 backend/*.pyc
 backend/.pytest_cache/
+backend/*.db
 
 # 通用
 .DS_Store
